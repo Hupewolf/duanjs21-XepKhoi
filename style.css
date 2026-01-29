@@ -1,0 +1,52 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0f172a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-direction: column;
+    font-family: sans-serif;
+}
+
+.dl {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-direction: column;
+    margin-top: 20px;
+}
+
+h2 {
+    text-align: center;
+    color: #ffffff;
+}
+
+.board {
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.card {
+    padding: 14px;
+    background: linear-gradient(to right, #38bdf8, #a78bfa);
+    border-radius: 12px;
+    color: #ffffff;
+    font-size: 18px;
+    cursor: grab;
+    transition: transform 0.2s, opacity 0.2s;
+}
+
+.card.dragging {
+    opacity: 0.4;
+    transform: scale(1.05);
+}
+
